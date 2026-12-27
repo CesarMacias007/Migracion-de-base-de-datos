@@ -7,6 +7,8 @@
 -- ============================================================================
 
 SET NOCOUNT ON;
+SET ANSI_NULLS ON;
+SET QUOTED_IDENTIFIER ON;
 GO
 
 IF DB_ID(N'inventario_legacy') IS NULL
@@ -16,6 +18,10 @@ END;
 GO
 
 USE inventario_legacy;
+GO
+
+SET ANSI_NULLS ON;
+SET QUOTED_IDENTIFIER ON;
 GO
 
 -- Limpieza previa para garantizar reproducibilidad
